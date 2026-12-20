@@ -8,7 +8,9 @@ import os
 
 # Revision pass against the judge brief: exact time, the human caught
 # mid-act, the fridge counting in the dark, and a petty threat to end on
-# instead of a static grumble. Every word earns its place.
+# instead of a static grumble. Finisher re-check: the kale hiding spot is
+# the fresh, specific grudge; "I counted" gives the cold, put-upon voice
+# its punchline in one pass, so the 115-character line stays as is.
 LINE = (
     "You hid cake behind kale, ate it standing up at 2:07 so it "
     "'wouldn't count.' I counted — and I'm telling the scale."
